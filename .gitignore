@@ -1,0 +1,8 @@
+# Ignore sensitive system files
+/var/secure/
+/var/log/
+
+# Ignore OS-specific files
+*.swp
+.DS_Store
+Thumbs.db

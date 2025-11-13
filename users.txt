@@ -1,0 +1,4 @@
+niha; sudo,dev,www-data
+usha; dev
+sanju; www-data
+krish; sudo,dev
